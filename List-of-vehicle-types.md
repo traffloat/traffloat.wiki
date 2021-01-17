@@ -1,0 +1,3 @@
+- [[Bus]]: transfers many workers compactly
+- [[Truck]]: transfers normal cargo
+- [[Constructor]]: required for constructing and upgrading buildings
