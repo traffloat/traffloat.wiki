@@ -1,0 +1,2 @@
+- [[Water]]: required for [[House]] and [[Photosynthesis]]
+- [[Refrigerant]]: absorbs heat in corridors it passes through, very viscous and expensive to transfer
