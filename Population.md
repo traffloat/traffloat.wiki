@@ -33,7 +33,7 @@ and the details of the task.
 | Operating a defense per action | -30 |
 | Operating an idle defense per second | -5 |
 | Operating a factory per reaction | -50 |
-| Searching [[bandits|Bandit]] per second | -5 |
+| Searching [[bandit]] per second | -5 |
 | Killing a [[bandit]] | -100 |
 | Driving a [[truck]] per second  | -20 |
 | Roaming at home per second | +1 |
