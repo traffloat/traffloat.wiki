@@ -28,7 +28,8 @@ The happiness change may vary further
 depending on the inhabitant ability
 and the details of the task.
 
-| Task | Base happiness change |
+| Task | Happiness change |
+| :---: | :---: |
 | Operating a defense per action | -30 |
 | Operating an idle defense per second | -5 |
 | Operating a factory per reaction | -50 |
