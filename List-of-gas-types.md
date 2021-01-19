@@ -1,4 +1,4 @@
 - [[Oxygen]]: required for human survival
-- [[Carbon dioxide]]: required for [[Photosynthesis]]
+- [[Carbon dioxide]]: required for [[photosynthesis|Oxygen farm]]
 - [[Nitrogen]]: an abundant, safe gas for pressure regulation
 - [[Hydrogen]]: highly explosive gas produced from [[Electrolysis]]
