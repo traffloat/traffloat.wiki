@@ -12,7 +12,8 @@ and perform the task until the happiness drops below its threshold.
 After that, the inhabitant enters resting mode
 at which it roams in the colony
 to travel to random buildings,
-increasing happiness upon reaching a destination.
+restoring happiness upon completing
+a task that increases happiness.
 
 Inhabitants may also be assigned specific tasks,
 which may deplete happiness more quickly.
@@ -20,3 +21,19 @@ They will try to find a similar task upon happiness restoration.
 
 The rate of happiness reduction and resting threshold
 depends on the task and inhabitant ability.
+
+## Tasks
+Inhabitants may perform the following tasks.
+The happiness change may vary further
+depending on the inhabitant ability
+and the details of the task.
+
+| Task | Base happiness change |
+| Operating a defense per action | -30 |
+| Operating an idle defense per second | -5 |
+| Operating a factory per reaction | -50 |
+| Searching [[bandits#Bandit]] per second | -5 |
+| Killing a [[bandit]] | -100 |
+| Driving a [[truck]] per second  | -20 |
+| Roaming at home per second | +1 |
+| Roaming, reaching a destination | +100 |
