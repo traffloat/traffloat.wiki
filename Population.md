@@ -1,7 +1,7 @@
 All buildings and vehicles require inhabitants to operate.
 
 Inhabitants are non-player characters that
-can be created by carrying [[DNA]] from the core to [[House]]s.
+can be created by carrying [[DNA]] from the [[core]] to [[house]]s.
 The DNA can also be activated with additional materials
 to produce inhabitants with different abilities.
 
