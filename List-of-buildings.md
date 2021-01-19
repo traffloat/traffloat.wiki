@@ -15,12 +15,14 @@
 ## [[Liquid]]
 - [[Combustion chamber]]
 - [[Liquid tank]]
+- [[Liquid bottler]]
 
 ## [[Gas]]
 - [[Oxygen farm]]
 - [[Electrolysis chamber]]
 - [[Fractional distiller]]
 - [[Pressurized tank]]
+- [[Gas bottler]]
 
 ## [[Defense]]
 - [[Shield]]
