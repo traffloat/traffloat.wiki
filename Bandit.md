@@ -15,7 +15,7 @@ may commit more severe griefing.
 (Unhappiness = -1000 - happiness)
 
 | Task | Required unhappiness | Unhappiness change |
-| :---: | :---: |
+| :---: | :---: | :---: |
 | Delete [[cargo]] in a [[vehicle]] | 0 | +50 |
 | Delete a [[vehicle]] | 500 | +100 |
 | [[Arson|Fire]] | 5000 | +500 |
