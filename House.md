@@ -10,7 +10,8 @@ a specific type of inhabitant.
 | :---: | :---: |
 | [[DNA]] | Regular inhabitant |
 
-## Consumptions
+## Consumption
+- For each active housing space, 2 L [[water]] per [[day|Time]]
 
 ## Population support
 Inhabitants become *homeless*
