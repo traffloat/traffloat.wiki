@@ -24,7 +24,7 @@ Homeless inhabitants reduce in
 
 ## Vanilla data
 ### Production
-- For each active housing space, 1 L [[water]] per [[day|Time]]
+- For each active housing space, 1 L [[urine]] per [[day|Time]]
 
 ### Consumption
 - For each active housing space, 2 L [[water]] per [[day|Time]]
