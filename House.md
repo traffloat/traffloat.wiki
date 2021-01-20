@@ -6,17 +6,31 @@ when supplied with the required materials.
 The house can be configured to produce
 a specific type of inhabitant.
 
-| Inputs | Output |
-| :---: | :---: |
-| [[DNA]] | Regular inhabitant |
-
-## Consumption
-- For each active housing space, 2 L [[water]] per [[day|Time]]
-
 ## Population support
+Each house can provide housing space
+to a finite number of inhabitants.
+Upgrades can increase the housing space.
+
 Inhabitants become *homeless*
 if their houses are destroyed.
 Homeless inhabitants roam around the colony
 until they find a new house or get assigned one.
 Homeless inhabitants reduce in
 [[happiness|Population#Happiness]] during roaming.
+
+| Inputs | Output |
+| :---: | :---: |
+| [[DNA]] | Regular inhabitant |
+
+## Vanilla data
+### Production
+- For each active housing space, 1 L [[water]] per [[day|Time]]
+
+### Consumption
+- For each active housing space, 2 L [[water]] per [[day|Time]]
+
+### Upgrades
+| Feature | Cost |
+| :---: | :---: |
+| Increase housing space | |
+| Unlock inhabitant type | |
