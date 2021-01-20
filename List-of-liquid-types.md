@@ -1,2 +1,3 @@
 - [[Water]]: required for [[house]] and [[photosynthesis|Oxygen farm]]
+- [[Urine]]: produced in houses, can be distilled or evaporated
 - [[Refrigerant]]: absorbs heat in corridors it passes through, very viscous and expensive to transfer
