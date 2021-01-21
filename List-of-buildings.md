@@ -10,7 +10,7 @@
 
 ## [[Electricity]]
 - [[Solar cell]]
-- [[Battery]]
+- [[Battery station]]
 
 ## [[Liquid]]
 - [[Combustion chamber]]
