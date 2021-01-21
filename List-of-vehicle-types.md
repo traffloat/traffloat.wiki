@@ -1,3 +1,0 @@
-- [[Car]]: transfers an inhabitant
-- [[Truck]]: transfers normal cargo
-- [[Constructor]]: required for [[constructing and upgrading buildings|construction]]
