@@ -14,8 +14,19 @@ Bandits with lower happiness levels
 may commit more severe griefing.
 (Unhappiness = -1000 - happiness)
 
-| Task | Required unhappiness | Unhappiness change |
-| :---: | :---: | :---: |
-| Delete [[cargo]] in a [[vehicle]] | 0 | +50 |
-| Delete a [[vehicle]] | 500 | +100 |
-| [[Arson|Fire]] | 5000 | +500 |
+| Task | Required unhappiness | Unhappiness change | Infamy |
+| :---: | :---: | :---: | :---: |
+| Delete [[cargo]] in a [[vehicle]] | 0 | +50 | 1 |
+| Delete a [[vehicle]] | 500 | +100 | +5 |
+| [[Arson|Fire]] | 5000 | +500 | +20 |
+| Murder | 5000 | +500 | +30 |
+
+## Elimination
+A bandit gains infamy by completing a griefing task.
+Infamy is proportional to the radius
+of a detection sphere around the bandit.
+Inhabitants inside the detection sphere may 
+take the task of policing
+and attack the bandit.
+
+Infamy gradually reduces over time.
