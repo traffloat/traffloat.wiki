@@ -52,7 +52,7 @@ and the viscosity of the liquid type being transferred.
 If the transferred liquid is a [[refrigerant]],
 it can absorb heat at the cost of consuming the liquid.
 
-### Cargo
+### Vehicles
 Rails can be built in corridors to allow [[trucks|Truck]] to move.
 The speed of the rail is bounded by the slowest truck in the rail.
 
