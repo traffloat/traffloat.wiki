@@ -5,5 +5,13 @@
 
 ## Minerals
 - [[Iron]]
-- [[Carbon]]
+- [[Coal]]
+- [[Nickel]]
+- [[Amino acid]]
+
+## Intermediates
+- [[Graphite]]
 - [[Silicon]]
+
+## Mechanism
+- [[DNA]]
