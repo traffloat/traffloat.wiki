@@ -28,6 +28,7 @@ Homeless inhabitants reduce in
 
 ### Consumption
 - For each active housing space, 2 L [[water]] per [[day|Time]]
+  - Deficiency for the nth day reduces happiness by 10n
 
 ### Upgrades
 | Feature | Cost |
