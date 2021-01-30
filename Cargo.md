@@ -6,3 +6,22 @@ but is the most complex to transport.
 ## Transportation
 
 ## Requests
+
+## List of cargo types
+### Containers
+- [[Gas bottle]]
+- [[Liquid bottle]]
+- [[Battery]]
+
+### Minerals
+- [[Iron]]
+- [[Coal]]
+- [[Nickel]]
+- [[Amino acid]]
+
+### Intermediates
+- [[Graphite]]
+- [[Silicon]]
+
+### Mechanism
+- [[DNA]]
