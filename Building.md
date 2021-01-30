@@ -1,30 +1,31 @@
-## [[Population]]
+## List of building types
+### [[Population]]
 - [[Core]]
 - [[House]]
 
-## [[Cargo]]
+### [[Cargo]]
 - [[Vehicle depot]]
 - [[Terminal]]
 - [[Storehouse]]
 - [[Incinerator]]
 
-## [[Electricity]]
+### [[Electricity]]
 - [[Solar cell]]
 - [[Battery station]]
 
-## [[Liquid]]
+### [[Liquid]]
 - [[Combustion chamber]]
 - [[Liquid tank]]
 - [[Liquid bottler]]
 
-## [[Gas]]
+### [[Gas]]
 - [[Oxygen farm]]
 - [[Electrolysis chamber]]
 - [[Fractional distiller]]
 - [[Pressurized tank]]
 - [[Gas bottler]]
 
-## [[Defense]]
+### [[Defense]]
 - [[Shield]]
 - [[Laser]]
 - [[Magnetic propeller]]
