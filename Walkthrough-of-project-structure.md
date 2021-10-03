@@ -46,3 +46,31 @@ An exhaustive list of entities and components *should* be listed in the implemen
 [`codegen::OptionalComponent`](https://traffloat.github.io/api/master/codegen/trait.OptionalComponent.html#implementors),
 but this list is currently not validated in any way,
 so it is likely that one forgets to update this list when refactoring components.
+
+## Types
+Basic (non-semantic, independent of ECS) data types are defined in the `traffloat_types` crate, including:
+
+- Scalar unit types (`ratio_def.rs`, `units.rs`)
+- Linear algebra types (`space.rs`)
+- 3D primitive "unit" shapes (cube, cylinder, sphere) (`geometry.rs`)
+  - The `Unit` here means that it is a unit shape (e.g. unit cube, unit sphere).
+    Although confusingly named, it has nothing to do with the `Unit` trait defined in `ratio_def.rs`)
+- Game rule definition types (refactoring soon)
+
+## Safety
+The `safety` crate provides a `safety::Safety` blanket trait,
+which helps avoid the use of `as` conversions
+between primitive types in the main crates
+in favor of more explicit conversion methods.
+See the documentation of each trait for details.
+
+## Codegen
+The `codegen` crate provides a wrapper attribute around `#[legion::system]` with better ergonomics for Traffloat.
+The [example in the documentation](https://traffloat.github.io/api/master/codegen/attr.system.html) should be self-explanatory.
+
+Other types in the codegen module are related to improvements to the ECS system
+that are independent of the game logic in Traffloat,
+such as time measurement and component dependency documentation.
+
+## Common
+The `traffloat` crate (`common/`) contains the main game simulation logic.
